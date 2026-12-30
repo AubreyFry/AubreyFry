@@ -1,6 +1,6 @@
 # Hi, I'm Aubrey Freiburger
 
-I'm a cybersecurity major at Trine University, with minors in Criminal Justice and Business. I write security tools in Python and build with AI.
+I'm a cybersecurity major at Trine University, minoring in Criminal Justice with a planned minor in Artificial Intelligence (new program from February 2027). I write security tools in Python and build with AI.
 
 > **Collaborative showcase projects live in [AubreyFry-Collab](https://github.com/AubreyFry-Collab).**
 >
